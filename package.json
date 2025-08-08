@@ -1,0 +1,19 @@
+{
+  "name": "multi-agent-web-automation",
+  "version": "1.0.0",
+  "description": "Multi-agent system for dynamic web automation",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && python main.py",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && pip install -r requirements.txt",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": ["ai", "web-automation", "multi-agent", "llm", "selenium"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

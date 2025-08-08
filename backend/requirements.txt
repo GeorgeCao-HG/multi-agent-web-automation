@@ -1,0 +1,29 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+selenium==4.15.2
+beautifulsoup4==4.12.2
+openai>=1.6.1,<2.0.0
+pydantic==2.5.0
+python-multipart==0.0.6
+aiofiles==23.2.1
+requests==2.31.0
+Pillow==10.1.0
+websockets==12.0
+asyncio==3.4.3
+python-dotenv==1.0.0
+chromadb==0.4.18
+langchain==0.1.0
+langchain-openai==0.1.0
+httpx==0.25.2
+
+# Computer Vision libraries
+opencv-python==4.8.1.78
+numpy==1.24.3
+scipy==1.11.4
+scikit-image==0.21.0
+pytesseract==0.3.10
+easyocr==1.7.0
+
+# Image processing
+imageio==2.33.1
+matplotlib==3.7.2
